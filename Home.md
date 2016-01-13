@@ -1,4 +1,5 @@
 Welcome to the com.nju.edu.cn.software.school.friend.service wiki!
+https://jersey.java.net/documentation/latest/sse.html
 # This project  uses famous JAX-RS framework jersey
 
 reference document:https://jersey.java.net/documentation/latest/jaxrs-resources.html
