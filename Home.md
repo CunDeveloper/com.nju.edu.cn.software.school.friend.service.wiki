@@ -1,5 +1,7 @@
 Welcome to the com.nju.edu.cn.software.school.friend.service wiki!
 https://jersey.java.net/documentation/latest/sse.html
+### Install Grade plugin in eclipse
+https://github.com/spring-projects/eclipse-integration-gradle/
 # This project  uses famous JAX-RS framework jersey
 
 reference document:https://jersey.java.net/documentation/latest/jaxrs-resources.html
