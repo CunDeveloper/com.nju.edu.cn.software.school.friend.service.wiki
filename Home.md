@@ -1,5 +1,7 @@
 Welcome to the com.nju.edu.cn.software.school.friend.service wiki!
 https://jersey.java.net/documentation/latest/sse.html
+http://picketlink.org/appsecurity/rest/
+http://stackoverflow.com/questions/26777083/best-practice-for-rest-token-based-authentication-with-jax-rs-and-jersey
 ### Install Grade plugin in eclipse
 https://github.com/spring-projects/eclipse-integration-gradle/
 # This project  uses famous JAX-RS framework jersey
