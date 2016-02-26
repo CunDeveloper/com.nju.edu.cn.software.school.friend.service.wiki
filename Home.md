@@ -1,4 +1,5 @@
 Welcome to the com.nju.edu.cn.software.school.friend.service wiki!
+http://www.cplusplus.com/doc/tutorial/namespaces/
 https://jersey.java.net/documentation/latest/sse.html
 http://picketlink.org/appsecurity/rest/
 http://stackoverflow.com/questions/26777083/best-practice-for-rest-token-based-authentication-with-jax-rs-and-jersey
