@@ -1,2 +1,2 @@
 # ThreadLocal变量定义
-ThreadLocal变量只能被同一个线程进行读写。即假如两个线程同时执行一段相同的代码，代码里引用了ThreadLocal变量。
+ThreadLocal变量只能被同一个线程进行读写。即假如两个线程同时执行一段相同的代码，即使代码块里引用了ThreadLocal变量。两个线程不能相互看到ThreadLocal变量。
