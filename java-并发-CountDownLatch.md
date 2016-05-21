@@ -1,0 +1,6 @@
+# CountDownLatch定义
+CountDownLatch是一个java.util.concurrent包下的并发类。此类允许一个或者多个线程等待一批操作完成后再去执行。一个CountDownLatch初始化使用一个count值。此值每次减一通过调用方法countDown()。线程调用await()方法将对线程进行阻塞直到count的值为0。
+
+# 举例
+下面将举一个简单的例子。Decrementer 在CountDownLatch上调用countDown()3次后，CountDownLatch上的count值才变为0，正在等待的Waiter将被释放从CountDownLatch的await()阻塞方法上。
+
