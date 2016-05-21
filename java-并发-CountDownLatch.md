@@ -10,7 +10,9 @@ CountDownLatch是一个java.util.concurrent包下的并发类。此类允许一�
     Decrementer decrementer = new Decrementer(latch);
     new Thread(decrementer).start();
 
-    public static class Waiter implements Runnable {
+Waiter类如下：
+
+     public static class Waiter implements Runnable {
 	CountDownLatch latch = null;
 		
 	public Waiter(CountDownLatch latch) {
@@ -31,7 +33,9 @@ CountDownLatch是一个java.util.concurrent包下的并发类。此类允许一�
     }
 
 
-   public static class Decrementer implements Runnable {
+Decrementer类如下：
+
+      public static class Decrementer implements Runnable {
 
 	private CountDownLatch latch;
 	public Decrementer(CountDownLatch latch) {
