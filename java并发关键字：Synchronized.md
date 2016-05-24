@@ -1,0 +1,3 @@
+一个java同步块是一个方法或者一段代码块使用synchronized关键字进行标记。java synchronized关键字可以避免条件竞争。
+# java关键字synchronized
+java 同步块可以使用synchronized进行标记。
