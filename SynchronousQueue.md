@@ -1,0 +1,3 @@
+# SynchronousQueue 定义
+SynchronousQueue 是同步队列接口BloueckingQueue的实现类。SynchronousQueue 的特征是在队列里最多只能有一个元素。当一个线程网队列里插入元素时，此线程将被阻塞直到另一个线程从队列中取出元素。如果一个线程从空的队列里取出元素，此线程将被阻塞直到另一个线程往队列中插入元素。
+ 
