@@ -1,0 +1,3 @@
+# DelayQueue 定义
+DelayQueue 是BlockingQueue接口的实现类。BlockingQueue的介绍参照BlockingQueue.
+DelayQueue讲阻塞element直到某一个阻塞时间到达。这个元素必须实现java.util.current.Delayed接口。Delayed接口定义如下：
